@@ -79,7 +79,7 @@ function navigationLabel(range, yearOffset, monthOffset) {
 }
 
 export default function WeightChart() {
-  const [range, setRange] = useState('1Y');
+  const [range, setRange] = useState('1W');
   const [yearOffset, setYearOffset] = useState(0);
   const [monthOffset, setMonthOffset] = useState(0);
   const [visibleData, setVisibleData] = useState([]);
