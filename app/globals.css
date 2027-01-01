@@ -132,10 +132,18 @@ h1 {
 }
 
 .weight-card__header {
-  align-items: flex-end;
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.weight-card__topline {
+  align-items: center;
   display: flex;
   gap: 1.2rem;
   justify-content: space-between;
+  width: 100%;
 }
 
 .weight-card h2 {
@@ -165,12 +173,6 @@ h1 {
 .weight-ranges {
   display: flex;
   gap: 1.2rem;
-}
-
-.weight-chart-controls {
-  align-items: center;
-  display: flex;
-  gap: 1.4rem;
 }
 
 .weight-period-navigation {
@@ -330,19 +332,8 @@ h1 {
     padding-right: 1.6rem;
   }
 
-  .weight-card__header {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
   .weight-ranges {
     gap: 1.8rem;
-  }
-
-  .weight-chart-controls {
-    align-items: flex-start;
-    flex-direction: column-reverse;
-    gap: 0.6rem;
   }
 
   .weight-period-navigation {

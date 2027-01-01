@@ -136,11 +136,11 @@ export default function WeightChart() {
   return (
     <section className="weight-card" aria-labelledby="weight-title">
       <div className="weight-card__header">
-        <div>
-          <h2 id="weight-title">Weight</h2>
-          <p className="weight-card__value">{latestWeight ?? '—'} {latestWeight !== undefined && <span>kg</span>}</p>
-        </div>
-        <div className="weight-chart-controls">
+        <div className="weight-card__topline">
+          <div>
+            <h2 id="weight-title">Weight</h2>
+            <p className="weight-card__value">{latestWeight ?? '—'} {latestWeight !== undefined && <span>kg</span>}</p>
+          </div>
           {(range === '1Y' || range === '1M') && (
             <div className="weight-period-navigation" aria-label={`${range} calendar navigation`}>
               <button
@@ -161,7 +161,8 @@ export default function WeightChart() {
               </button>
             </div>
           )}
-          <div className="weight-ranges" aria-label="Weight chart time range">
+        </div>
+        <div className="weight-ranges" aria-label="Weight chart time range">
           {ranges.map(({ label }) => (
             <button
               key={label}
@@ -177,7 +178,6 @@ export default function WeightChart() {
               {label}
             </button>
           ))}
-          </div>
         </div>
       </div>
 
