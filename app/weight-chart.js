@@ -138,7 +138,6 @@ export default function WeightChart() {
       <div className="weight-card__header">
         <div className="weight-card__topline">
           <div>
-            <h2 id="weight-title">Weight</h2>
             <p className="weight-card__value">{latestWeight ?? '—'} {latestWeight !== undefined && <span>kg</span>}</p>
           </div>
           {(range === '1Y' || range === '1M') && (
@@ -198,19 +197,19 @@ export default function WeightChart() {
                 tickLine={false}
                 axisLine={false}
                 minTickGap={24}
-                tick={{ fill: '#3e4a61', fontSize: 11 }}
+                tick={{ fill: '#333333', fontSize: 11 }}
               />
               <YAxis
                 domain={['dataMin - 2', 'dataMax + 2']}
                 tickLine={false}
                 axisLine={false}
-                tick={{ fill: '#3e4a61', fontSize: 11 }}
+                tick={{ fill: '#333333', fontSize: 11 }}
                 tickFormatter={(value) => `${value}`}
               />
               <Tooltip
                 labelFormatter={formatDate}
                 formatter={(value) => [`${value} kg`, 'Weight']}
-                contentStyle={{ border: '1px solid #3e4a61', borderRadius: 8, color: '#1a2639', backgroundColor: '#d9dad7' }}
+                contentStyle={{ border: '1px solid #333333', borderRadius: 8, color: '#333333', backgroundColor: '#f9f9f9' }}
               />
               <Area
                 type="monotone"
