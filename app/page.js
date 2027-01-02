@@ -15,8 +15,8 @@ export default function Home() {
       </div>
       <div className="intro-text">
         <p>
-          Thanks for visiting. Here all my gainer related content around the
-          internet. Free welcome to expole my fingerprint in the community and
+          Thanks for visiting. Here is all my gainer related content around the
+          internet. Feel free to explore my fingerprint in the community and
           follow my weight gain journey.
         </p>
       </div>
