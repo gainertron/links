@@ -186,35 +186,35 @@ export default function WeightChart() {
             <AreaChart data={visibleData} margin={{ top: 12, right: 4, left: -20, bottom: 0 }}>
               <defs>
                 <linearGradient id="weight-fill" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stopColor="#3e4a61" stopOpacity={0.2} />
-                  <stop offset="100%" stopColor="#3e4a61" stopOpacity={0.01} />
+                  <stop offset="0%" stopColor="var(--chart)" stopOpacity={0.2} />
+                  <stop offset="100%" stopColor="var(--chart)" stopOpacity={0.01} />
                 </linearGradient>
               </defs>
-              <CartesianGrid vertical={false} stroke="#3e4a61" strokeOpacity={0.2} strokeDasharray="3 5" />
+              <CartesianGrid vertical={false} stroke="var(--chart)" strokeOpacity={0.2} strokeDasharray="3 5" />
               <XAxis
                 dataKey="date"
                 tickFormatter={formatDate}
                 tickLine={false}
                 axisLine={false}
                 minTickGap={24}
-                tick={{ fill: '#333333', fontSize: 11 }}
+                tick={{ fill: 'var(--ink)', fontSize: 11 }}
               />
               <YAxis
                 domain={['dataMin - 2', 'dataMax + 2']}
                 tickLine={false}
                 axisLine={false}
-                tick={{ fill: '#333333', fontSize: 11 }}
+                tick={{ fill: 'var(--ink)', fontSize: 11 }}
                 tickFormatter={(value) => `${value}`}
               />
               <Tooltip
                 labelFormatter={formatDate}
                 formatter={(value) => [`${value} kg`, 'Weight']}
-                contentStyle={{ border: '1px solid #333333', borderRadius: 8, color: '#333333', backgroundColor: '#f9f9f9' }}
+                contentStyle={{ border: '1px solid var(--ink)', borderRadius: 8, color: 'var(--ink)', backgroundColor: 'var(--card)' }}
               />
               <Area
                 type="monotone"
                 dataKey="weight"
-                stroke="#3e4a61"
+                stroke="var(--chart)"
                 strokeWidth={2.5}
                 fill="url(#weight-fill)"
                 activeDot={{ r: 4, strokeWidth: 0 }}
